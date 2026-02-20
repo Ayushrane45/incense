@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Pure Fragrance for queries or bulk orders.">
+    <title>Contact Us - Pure Fragrance</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        .contact-container{
+            display:flex;
+            flex-wrap:wrap;
+            gap:40px;
+            margin-bottom:60px;
+        }
+
+        .contact-info,
+        .contact-form{
+            flex:1;
+            min-width:300px;
+        }
+
+        .form-group{
+            margin-bottom:20px;
+        }
+
+        .form-group label{
+            display:block;
+            margin-bottom:5px;
+            font-weight:bold;
+            color:var(--text-color);
+        }
+
+        .form-group input,
+        .form-group textarea{
+            width:100%;
+            padding:10px;
+            border:1px solid #ccc;
+            border-radius:4px;
+            font-family:var(--font-body);
+        }
+
+        .form-group textarea{
+            height:150px;
+        }
+
+        .map-placeholder{
+            width:100%;
+            height:400px;
+            background:#eee;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:#aaa;
+            margin-bottom:60px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <a href="index.html">Pure Fragrance</a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section class="hero no-image" style="height:50vh;">
+    <div class="hero-content">
+        <h1>Get in Touch</h1>
+        <p>We would love to hear from you</p>
+    </div>
+</section>
+
+<section style="padding:60px 0;">
+    <div class="container">
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h2 class="section-title" style="text-align:left;margin-left:0;left:0;transform:none;">
+                    Contact Information
+                </h2>
+
+                <p style="margin-bottom:30px;">
+                    If you have any question or want bulk order, please contact us.
+                </p>
+
+                <div style="margin-bottom:20px;display:flex;align-items:start;">
+                    <i class="fas fa-map-marker-alt" style="color:var(--accent-maroon);width:25px;margin-top:5px;"></i>
+                    <p>
+                        123 Spiritual Lane, Fragrance Vihar <br>
+                        Mysore, Karnataka 570001 <br>
+                        India
+                    </p>
+                </div>
+
+                <div style="margin-bottom:20px;display:flex;align-items:center;">
+                    <i class="fas fa-phone" style="color:var(--accent-maroon);width:25px;"></i>
+                    <p>+91 98765 43210</p>
+                </div>
+
+                <div style="margin-bottom:20px;display:flex;align-items:center;">
+                    <i class="fas fa-envelope" style="color:var(--accent-maroon);width:25px;"></i>
+                    <p>hello@purefragrance.com</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2 class="section-title" style="text-align:left;margin-left:0;left:0;transform:none;">
+                    Send a Message
+                </h2>
+
+                <form action="#" method="POST">
+
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Send Message</button>
+
+                </form>
+            </div>
+
+        </div>
+
+        <div class="map-placeholder">
+            <div style="text-align:center;">
+                <i class="fas fa-map-marked-alt fa-5x"></i>
+                <p style="margin-top:20px;">Google Map Placeholder</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+
+            <div class="footer-col">
+                <h4>Pure Fragrance</h4>
+                <p>We bring peace and positivity through traditional aromatherapy.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Our Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Connect With Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Pure Fragrance Agarbatti. All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
